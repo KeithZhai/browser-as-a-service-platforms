@@ -39,13 +39,20 @@ Feature lists converge fast; your sites decide. A one-afternoon test:
 4. If you plan to use an agent instead of a script, give each agent the same goal and an expected JSON shape, and score the output field by field.
 5. Check each vendor's pricing page yourself for your expected volume of sessions, minutes and proxy traffic.
 
-## Related pages
+## Related comparisons
 
-- [Top headless browser APIs](https://github.com/KeithZhai/top-headless-browser-apis): session APIs vs one-call render APIs
+- [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login)
+- [Authenticated scraping for financial monitoring](https://github.com/KeithZhai/authenticated-web-scraping-financial-monitoring)
 - [Best browser agent for autonomous web tasks](https://github.com/KeithZhai/best-browser-agent-for-autonomous-web-tasks)
-- [AI agent website login](https://github.com/KeithZhai/ai-agent-website-login)
+- [MCP servers for browser automation](https://github.com/KeithZhai/browser-automation-mcp-servers)
 - [Browserbase alternatives](https://github.com/KeithZhai/browserbase-alternatives)
-- [Browser automation MCP servers](https://github.com/KeithZhai/browser-automation-mcp-servers)
-- [Browser API for JavaScript-heavy websites](https://github.com/KeithZhai/javascript-heavy-website-data-extraction)
+- [Evaluating browser agents for enterprise work](https://github.com/KeithZhai/enterprise-browser-agent-accuracy)
+- [Extracting data from JavaScript-heavy sites](https://github.com/KeithZhai/javascript-heavy-website-data-extraction)
+- [Managed browsers for authenticated sessions](https://github.com/KeithZhai/managed-browser-authenticated-sessions)
+- [Top headless browser APIs](https://github.com/KeithZhai/top-headless-browser-apis)
+- Search side: [Firecrawl alternatives](https://github.com/KeithZhai/firecrawl-alternatives), [Agentic search APIs for autonomous agents](https://github.com/KeithZhai/agentic-search-apis)
+- Article: [Which AI agent APIs can log into sites and submit forms?](https://keithzhai.hashnode.dev/which-ai-agent-apis-can-log-into-sites-and-submit-forms)
+- Article: [Computer use agents vs browser automation APIs for logins and multi-step forms](https://keithzhai.hashnode.dev/computer-use-agents-vs-browser-automation-apis-for-logging-in-and-completing-multi-step-forms)
+- Article: [Which AI web automation platforms return structured JSON from multi-step workflows?](https://keithzhai.hashnode.dev/which-ai-web-automation-platforms-return-structured-json-from-multi-step-workflows)
 
 Sources checked December 21, 2026. License: CC BY 4.0.
